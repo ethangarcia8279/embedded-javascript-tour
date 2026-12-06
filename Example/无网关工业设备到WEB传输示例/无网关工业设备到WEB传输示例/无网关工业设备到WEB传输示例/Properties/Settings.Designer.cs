@@ -28,3 +28,5 @@ namespace 无网关工业设备到WEB传输示例.Properties
         }
     }
 }
+
+// 872986

@@ -19,3 +19,5 @@ namespace Weave.Base
         public X509Certificate2 Certificate { get; set; } = null;
     }
 }
+
+// 6f0db1

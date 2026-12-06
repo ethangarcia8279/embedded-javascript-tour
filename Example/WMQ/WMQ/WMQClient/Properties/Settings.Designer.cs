@@ -28,3 +28,5 @@ namespace WMQClient.Properties
         }
     }
 }
+
+// 5be77b

@@ -49,3 +49,5 @@ namespace Weave.Base.Interface
         event WeaveDeleteSocketListEvent weaveDeleteSocketListEvent;
     }
 }
+
+// fbd933

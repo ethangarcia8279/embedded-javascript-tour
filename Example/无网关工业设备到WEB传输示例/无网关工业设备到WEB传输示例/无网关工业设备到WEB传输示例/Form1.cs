@@ -55,3 +55,5 @@ namespace 无网关工业设备到WEB传输示例
         public string SnID;
     }
 }
+
+// 3d37eb

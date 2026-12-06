@@ -220,3 +220,5 @@ String.prototype.getBytes = function () {
         }
     return byteArray;
 }
+
+// 72410c

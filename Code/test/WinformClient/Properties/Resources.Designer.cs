@@ -61,3 +61,5 @@ namespace winformclient.Properties {
         }
     }
 }
+
+// 36fec0

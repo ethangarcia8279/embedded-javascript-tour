@@ -37,3 +37,5 @@ namespace WeaveBase
         bool socketvalidation(WeaveBase.WeaveSession bm);
     }
 }
+
+// 342c38

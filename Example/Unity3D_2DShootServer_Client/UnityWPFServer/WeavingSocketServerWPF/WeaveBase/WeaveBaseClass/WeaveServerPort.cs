@@ -11,3 +11,5 @@
         public IDataparsing BytesDataparsing { get; set; }
     }
 }
+
+// c935b3

@@ -8,3 +8,5 @@
         bool Run(WevaeSocketSession socketSession);
     }
 }
+
+// 7d0608

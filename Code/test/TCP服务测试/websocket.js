@@ -216,3 +216,5 @@ String.prototype.getBytes = function () {
         }
     return byteArray;
 }
+
+// c5a5dd

@@ -186,3 +186,5 @@ String.prototype.getBytes = function () {
         }
     return byteArray;
 }
+
+// bec218

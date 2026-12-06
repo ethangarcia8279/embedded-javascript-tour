@@ -28,3 +28,5 @@ namespace WindowsFormsApplication1.Properties
         }
     }
 }
+
+// 95d6d5

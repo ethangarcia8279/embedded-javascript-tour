@@ -25,3 +25,5 @@ namespace MyTcpCommandLibrary
         ServerSendGetGameScoreResult = 0x09
     }
 }
+
+// 6fd13d

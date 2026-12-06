@@ -20,3 +20,5 @@ namespace WeaveBase
     public delegate void deleteSoc(Socket soc, string token);
    public  delegate void SendHeadDelegate(Socket handler, byte[] tempbtye);
 }
+
+// 68fae9

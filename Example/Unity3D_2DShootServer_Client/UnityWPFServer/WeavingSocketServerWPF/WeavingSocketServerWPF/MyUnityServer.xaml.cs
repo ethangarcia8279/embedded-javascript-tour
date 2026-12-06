@@ -290,3 +290,5 @@ namespace WeavingSocketServerWPF
         public string UserName { get; set; }
     }
 }
+
+// f4d870

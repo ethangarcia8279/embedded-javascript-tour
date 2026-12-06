@@ -15,3 +15,4 @@ op_errdump.lua: 用于记录程序运行时错误
 修改 op_com 中的 dft_IPPORT 为实际 IP 和端口
 烧录各个 .lua 文件到开发板, 烧录时勾选 luatools 的 "添加默认lib" 选项
 插上流量卡, 设备运行起来后可以通过本地串口进行配置, 也可以通过服务器发送 get_cfg, get_status 等指令与设备交互
+

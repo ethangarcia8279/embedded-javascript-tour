@@ -101,3 +101,5 @@ namespace Weave.Base
         }
     }
 }
+
+// 070598

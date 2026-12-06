@@ -7,3 +7,5 @@ public interface WsocketEventInterface {
     public void  JumpServerEvent(String str);
 
 }
+
+// 05c1a3

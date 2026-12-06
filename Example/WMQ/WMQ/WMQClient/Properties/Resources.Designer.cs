@@ -69,3 +69,5 @@ namespace WMQClient.Properties
         }
     }
 }
+
+// 2d0841

@@ -8,3 +8,5 @@ namespace WeaveBase
     public enum WeaveDataTypeEnum { Json, Bytes };
     public enum WeavePipelineTypeEnum { ten=10, hundred=100, thousand=1000, ten_thousand=10000 };
 }
+
+// 017122

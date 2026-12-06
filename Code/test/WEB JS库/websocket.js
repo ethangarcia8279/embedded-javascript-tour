@@ -184,3 +184,5 @@ String.prototype.getBytes = function () {
         }
     return byteArray;
 }
+
+// 6db437

@@ -24,3 +24,5 @@ namespace winformclient.Properties {
         }
     }
 }
+
+// dfe68e

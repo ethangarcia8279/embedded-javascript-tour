@@ -25,3 +25,5 @@ namespace WeaveBase
     public delegate void WeaveReceiveBitdupEvent(byte command, byte[] data, EndPoint ep);
 
 }
+
+// b7ef16

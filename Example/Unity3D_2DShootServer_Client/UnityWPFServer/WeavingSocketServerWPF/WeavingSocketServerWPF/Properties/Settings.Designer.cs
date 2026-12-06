@@ -28,3 +28,5 @@ namespace WeavingSocketServerWPF.Properties
         }
     }
 }
+
+// 9584c3

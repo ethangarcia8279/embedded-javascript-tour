@@ -354,3 +354,5 @@ namespace DigitalRuby.Threading
         public EZThread Instance { get { return singleton; } }
     }
 }
+
+// e38a22

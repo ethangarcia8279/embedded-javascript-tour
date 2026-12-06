@@ -25,3 +25,5 @@ namespace Weave.Base
     public delegate void WeaveReceiveSslbitEvent(byte command, byte[] data, SslStream soc);
     
 }
+
+// 6b07da

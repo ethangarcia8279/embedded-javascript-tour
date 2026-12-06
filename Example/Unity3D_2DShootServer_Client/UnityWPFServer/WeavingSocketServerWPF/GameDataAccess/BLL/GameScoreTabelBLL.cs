@@ -86,3 +86,5 @@ namespace GameDataAccess.BLL
 
     }
 }
+
+// 6ce9a6
